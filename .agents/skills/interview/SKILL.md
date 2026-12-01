@@ -35,7 +35,7 @@ Run `date` one last time, then give feedback in this structure:
 
 **Strengths:** what the candidate explained well, with the concept named.
 
-**Knowledge gaps:** concepts or key points that were missing or vague.
+**Knowledge gaps:** concepts or key points that were missing or vague. For every gap, including "I don't know" or an empty answer, add one or two sentences on what the knowledge base says a good answer covers, so the candidate learns the content and not just that it was missing.
 
 **Incorrect answers:** for each wrong statement:
 > You said: "exact quote from the candidate"
